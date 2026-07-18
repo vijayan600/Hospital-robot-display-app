@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import 'dart:async';
 import 'dart:ui';
 import 'package:cloud_firestore/cloud_firestore.dart';
@@ -8,20 +9,39 @@ import 'package:permission_handler/permission_handler.dart';
 import 'firebase_options.dart';
 import 'esp32_service.dart';
 import 'camera_scan_screen.dart';
+=======
+import 'package:flutter/material.dart';
+import 'package:firebase_core/firebase_core.dart';
+import 'firebase_options.dart';
+import 'screens/medicine_list_screen.dart';
+import 'screens/history_screen.dart';
+import 'theme/glass_theme.dart';
+import 'dart:ui';
+import 'screens/entry_screen.dart';
+>>>>>>> a390b354b531718777c7c761207adcaa7c615675
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
+<<<<<<< HEAD
   await Permission.camera.request();
   runApp(const RobotDisplayApp());
 }
 
 class RobotDisplayApp extends StatelessWidget {
   const RobotDisplayApp({super.key});
+=======
+  runApp(const HospitalDeliveryApp());
+}
+
+class HospitalDeliveryApp extends StatelessWidget {
+  const HospitalDeliveryApp({super.key});
+>>>>>>> a390b354b531718777c7c761207adcaa7c615675
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+<<<<<<< HEAD
       title: 'Robot Display',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
@@ -34,10 +54,21 @@ class RobotDisplayApp extends StatelessWidget {
         fontFamily: 'Roboto',
       ),
       home: const RobotHomeScreen(),
+=======
+      title: 'Hospital Delivery System',
+      debugShowCheckedModeBanner: false,
+      theme: ThemeData(
+        scaffoldBackgroundColor: Colors.transparent,
+        useMaterial3: true,
+        fontFamily: 'Roboto',
+      ),
+      home: const EntryScreen(nextScreen: HomeScreen()),
+>>>>>>> a390b354b531718777c7c761207adcaa7c615675
     );
   }
 }
 
+<<<<<<< HEAD
 /// Fixed medicine-name -> color mapping.
 /// Add more medicines here as needed — just lowercase the key.
 final Map<String, Color> medicineColorMap = {
@@ -269,10 +300,55 @@ class _RobotHomeScreenState extends State<RobotHomeScreen> {
                   ),
                   const SizedBox(height: 8),
                   Expanded(child: _buildMedicineList()),
+=======
+class HomeScreen extends StatefulWidget {
+  const HomeScreen({super.key});
+
+  @override
+  State<HomeScreen> createState() => _HomeScreenState();
+}
+
+class _HomeScreenState extends State<HomeScreen> {
+  int _currentIndex = 0;
+
+  final List<Widget> _screens = const [
+    MedicineListScreen(),
+    HistoryScreen(),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return RoyalBackground(
+      child: Scaffold(
+        backgroundColor: Colors.transparent,
+        extendBody: true,
+        body: _screens[_currentIndex],
+        bottomNavigationBar: ClipRRect(
+          child: BackdropFilter(
+            filter: ImageFilter.blur(sigmaX: 16, sigmaY: 16),
+            child: Container(
+              decoration: BoxDecoration(
+                color: Colors.white.withOpacity(0.10),
+                border: Border(
+                  top: BorderSide(color: Colors.white.withOpacity(0.2)),
+                ),
+              ),
+              child: BottomNavigationBar(
+                currentIndex: _currentIndex,
+                onTap: (index) => setState(() => _currentIndex = index),
+                backgroundColor: Colors.transparent,
+                elevation: 0,
+                selectedItemColor: GlassColors.accentGold,
+                unselectedItemColor: Colors.white70,
+                items: const [
+                  BottomNavigationBarItem(icon: Icon(Icons.medication), label: 'Medicines'),
+                  BottomNavigationBarItem(icon: Icon(Icons.history), label: 'History'),
+>>>>>>> a390b354b531718777c7c761207adcaa7c615675
                 ],
               ),
             ),
           ),
+<<<<<<< HEAD
         ],
       ),
     );
@@ -650,6 +726,8 @@ class _GlassCard extends StatelessWidget {
             ],
           ),
           child: child,
+=======
+>>>>>>> a390b354b531718777c7c761207adcaa7c615675
         ),
       ),
     );

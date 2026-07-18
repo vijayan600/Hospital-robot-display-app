@@ -1,6 +1,11 @@
 {
+<<<<<<< HEAD
     "name": "robot_monitor",
     "short_name": "robot_monitor",
+=======
+    "name": "hospital_delivery_app",
+    "short_name": "hospital_delivery_app",
+>>>>>>> a390b354b531718777c7c761207adcaa7c615675
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

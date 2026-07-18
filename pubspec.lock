@@ -41,6 +41,7 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.1.2"
+<<<<<<< HEAD
   camera:
     dependency: "direct main"
     description:
@@ -81,6 +82,8 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "0.3.5+4"
+=======
+>>>>>>> a390b354b531718777c7c761207adcaa7c615675
   characters:
     dependency: transitive
     description:
@@ -145,6 +148,7 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.19.1"
+<<<<<<< HEAD
   cross_file:
     dependency: transitive
     description:
@@ -153,6 +157,8 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "0.3.5+4"
+=======
+>>>>>>> a390b354b531718777c7c761207adcaa7c615675
   cupertino_icons:
     dependency: "direct main"
     description:
@@ -177,6 +183,33 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.2.0"
+<<<<<<< HEAD
+=======
+  firebase_auth:
+    dependency: "direct main"
+    description:
+      name: firebase_auth
+      sha256: "0fed2133bee1369ee1118c1fef27b2ce0d84c54b7819a2b17dada5cfec3b03ff"
+      url: "https://pub.dev"
+    source: hosted
+    version: "5.7.0"
+  firebase_auth_platform_interface:
+    dependency: transitive
+    description:
+      name: firebase_auth_platform_interface
+      sha256: "871c9df4ec9a754d1a793f7eb42fa3b94249d464cfb19152ba93e14a5966b386"
+      url: "https://pub.dev"
+    source: hosted
+    version: "7.7.3"
+  firebase_auth_web:
+    dependency: transitive
+    description:
+      name: firebase_auth_web
+      sha256: d9ada769c43261fd1b18decf113186e915c921a811bd5014f5ea08f4cf4bc57e
+      url: "https://pub.dev"
+    source: hosted
+    version: "5.15.3"
+>>>>>>> a390b354b531718777c7c761207adcaa7c615675
   firebase_core:
     dependency: "direct main"
     description:
@@ -210,6 +243,7 @@ packages:
     dependency: "direct dev"
     description:
       name: flutter_launcher_icons
+<<<<<<< HEAD
       sha256: "526faf84284b86a4cb36d20a5e45147747b7563d921373d4ee0559c54fcdbcea"
       url: "https://pub.dev"
     source: hosted
@@ -222,6 +256,20 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.0.35"
+=======
+      sha256: "10f13781741a2e3972126fae08393d3c4e01fa4cd7473326b94b72cf594195e7"
+      url: "https://pub.dev"
+    source: hosted
+    version: "0.14.4"
+  flutter_lints:
+    dependency: "direct dev"
+    description:
+      name: flutter_lints
+      sha256: "3105dc8492f6183fb076ccf1f351ac3d60564bff92e20bfc4af9cc1651f4e7e1"
+      url: "https://pub.dev"
+    source: hosted
+    version: "6.0.0"
+>>>>>>> a390b354b531718777c7c761207adcaa7c615675
   flutter_test:
     dependency: "direct dev"
     description: flutter
@@ -232,6 +280,7 @@ packages:
     description: flutter
     source: sdk
     version: "0.0.0"
+<<<<<<< HEAD
   http:
     dependency: "direct main"
     description:
@@ -240,6 +289,8 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.6.0"
+=======
+>>>>>>> a390b354b531718777c7c761207adcaa7c615675
   http_parser:
     dependency: transitive
     description:
@@ -249,13 +300,28 @@ packages:
     source: hosted
     version: "4.1.2"
   image:
+<<<<<<< HEAD
     dependency: "direct main"
+=======
+    dependency: transitive
+>>>>>>> a390b354b531718777c7c761207adcaa7c615675
     description:
       name: image
       sha256: "6300175e00616bbc832e2fc91bfa4d776af5402c81c7151bee6905bb08473c52"
       url: "https://pub.dev"
     source: hosted
     version: "4.9.1"
+<<<<<<< HEAD
+=======
+  intl:
+    dependency: "direct main"
+    description:
+      name: intl
+      sha256: d6f56758b7d3014a48af9701c085700aac781a92a87a62b1333b46d8879661cf
+      url: "https://pub.dev"
+    source: hosted
+    version: "0.19.0"
+>>>>>>> a390b354b531718777c7c761207adcaa7c615675
   json_annotation:
     dependency: transitive
     description:
@@ -288,6 +354,17 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "3.0.2"
+<<<<<<< HEAD
+=======
+  lints:
+    dependency: transitive
+    description:
+      name: lints
+      sha256: "12f842a479589fea194fe5c5a3095abc7be0c1f2ddfa9a0e76aed1dbd26a87df"
+      url: "https://pub.dev"
+    source: hosted
+    version: "6.1.0"
+>>>>>>> a390b354b531718777c7c761207adcaa7c615675
   matcher:
     dependency: transitive
     description:
@@ -320,6 +397,7 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.9.1"
+<<<<<<< HEAD
   permission_handler:
     dependency: "direct main"
     description:
@@ -368,6 +446,8 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "0.2.1"
+=======
+>>>>>>> a390b354b531718777c7c761207adcaa7c615675
   petitparser:
     dependency: transitive
     description:
@@ -421,6 +501,7 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.1.4"
+<<<<<<< HEAD
   stream_transform:
     dependency: transitive
     description:
@@ -429,6 +510,8 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.1.1"
+=======
+>>>>>>> a390b354b531718777c7c761207adcaa7c615675
   string_scanner:
     dependency: transitive
     description:
@@ -502,5 +585,10 @@ packages:
     source: hosted
     version: "3.1.3"
 sdks:
+<<<<<<< HEAD
   dart: ">=3.11.0 <4.0.0"
   flutter: ">=3.38.0"
+=======
+  dart: ">=3.12.2 <4.0.0"
+  flutter: ">=3.22.0"
+>>>>>>> a390b354b531718777c7c761207adcaa7c615675

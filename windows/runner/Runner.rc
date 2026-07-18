@@ -90,12 +90,21 @@ BEGIN
         BLOCK "040904e4"
         BEGIN
             VALUE "CompanyName", "com.example" "\0"
+<<<<<<< HEAD
             VALUE "FileDescription", "robot_monitor" "\0"
             VALUE "FileVersion", VERSION_AS_STRING "\0"
             VALUE "InternalName", "robot_monitor" "\0"
             VALUE "LegalCopyright", "Copyright (C) 2026 com.example. All rights reserved." "\0"
             VALUE "OriginalFilename", "robot_monitor.exe" "\0"
             VALUE "ProductName", "robot_monitor" "\0"
+=======
+            VALUE "FileDescription", "hospital_delivery_app" "\0"
+            VALUE "FileVersion", VERSION_AS_STRING "\0"
+            VALUE "InternalName", "hospital_delivery_app" "\0"
+            VALUE "LegalCopyright", "Copyright (C) 2026 com.example. All rights reserved." "\0"
+            VALUE "OriginalFilename", "hospital_delivery_app.exe" "\0"
+            VALUE "ProductName", "hospital_delivery_app" "\0"
+>>>>>>> a390b354b531718777c7c761207adcaa7c615675
             VALUE "ProductVersion", VERSION_AS_STRING "\0"
         END
     END

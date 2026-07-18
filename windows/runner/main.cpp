@@ -27,7 +27,11 @@ int APIENTRY wWinMain(_In_ HINSTANCE instance, _In_opt_ HINSTANCE prev,
   FlutterWindow window(project);
   Win32Window::Point origin(10, 10);
   Win32Window::Size size(1280, 720);
+<<<<<<< HEAD
   if (!window.Create(L"robot_monitor", origin, size)) {
+=======
+  if (!window.Create(L"hospital_delivery_app", origin, size)) {
+>>>>>>> a390b354b531718777c7c761207adcaa7c615675
     return EXIT_FAILURE;
   }
   window.SetQuitOnClose(true);

@@ -4,6 +4,19 @@ import 'package:firebase_core/firebase_core.dart' show FirebaseOptions;
 import 'package:flutter/foundation.dart'
     show defaultTargetPlatform, kIsWeb, TargetPlatform;
 
+<<<<<<< HEAD
+=======
+/// Default [FirebaseOptions] for use with your Firebase apps.
+///
+/// Example:
+/// ```dart
+/// import 'firebase_options.dart';
+/// // ...
+/// await Firebase.initializeApp(
+///   options: DefaultFirebaseOptions.currentPlatform,
+/// );
+/// ```
+>>>>>>> a390b354b531718777c7c761207adcaa7c615675
 class DefaultFirebaseOptions {
   static FirebaseOptions get currentPlatform {
     if (kIsWeb) {
@@ -75,4 +88,8 @@ class DefaultFirebaseOptions {
     storageBucket: 'hospital-delivery-robot.firebasestorage.app',
     measurementId: 'G-7JGFBF7YEL',
   );
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> a390b354b531718777c7c761207adcaa7c615675

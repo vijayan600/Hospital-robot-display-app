@@ -1,10 +1,18 @@
 # Project-level configuration.
 cmake_minimum_required(VERSION 3.14)
+<<<<<<< HEAD
 project(robot_monitor LANGUAGES CXX)
 
 # The name of the executable created for the application. Change this to change
 # the on-disk name of your application.
 set(BINARY_NAME "robot_monitor")
+=======
+project(hospital_delivery_app LANGUAGES CXX)
+
+# The name of the executable created for the application. Change this to change
+# the on-disk name of your application.
+set(BINARY_NAME "hospital_delivery_app")
+>>>>>>> a390b354b531718777c7c761207adcaa7c615675
 
 # Explicitly opt in to modern CMake behaviors to avoid warnings with recent
 # versions of CMake.

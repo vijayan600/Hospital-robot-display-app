@@ -4,8 +4,13 @@
 
 list(APPEND FLUTTER_PLUGIN_LIST
   cloud_firestore
+<<<<<<< HEAD
   firebase_core
   permission_handler_windows
+=======
+  firebase_auth
+  firebase_core
+>>>>>>> a390b354b531718777c7c761207adcaa7c615675
 )
 
 list(APPEND FLUTTER_FFI_PLUGIN_LIST
