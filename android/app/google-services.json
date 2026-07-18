@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "888700331288",
+    "project_id": "hospital-delivery-robot",
+    "storage_bucket": "hospital-delivery-robot.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:888700331288:android:8415dfccea76c0663c2a6d",
+        "android_client_info": {
+          "package_name": "com.example.hospital_delivery_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDqJ3OSGhKkgrzUwJ3X3kteTcQlrc5r-w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
